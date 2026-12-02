@@ -17,12 +17,12 @@ Before that I was at the Department for Business and Trade, working on Airflow p
 ## Earlier 🌱 ML projects
 
 #### :ambulance: EndoGPT
-EndoGPT is a medical NLP, we trained a version of ChatGPT(BioGPT) to generate synthetic endoscopy reports, which include long sections of free text, in partnership with Guy's and St Thomas’ Hospital. This anonomysises the data sufficient for the ethics board to approve releasing the reports to data scientists outside the hospital.\
+EndoGPT is a medical NLP, we trained a version BioGPT to generate synthetic endoscopy reports, which include long sections of free text, in partnership with Guy's and St Thomas’ Hospital. This anonomysises the data sufficient for the ethics board to approve releasing the reports to data scientists outside the hospital.\
 https://nabillawrence-endogpt-websiteappmain-5v2wnl.streamlit.app/ \
 https://github.com/NabilLawrence/EndoGPT
 
 #### 🩻 X-ray Analyser
-X-ray Analyser is a simple Neural Network trained on [this set of X-rays from kaggle](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia). Which can identify X-rays which show symptoms of Pneumonia and those which do not. The model is built using Tensor Flow Sequentian and has an accuracy of 86%. \
+X-ray Analyser is a simple Neural Network trained on [this set of X-rays from kaggle](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia). Which can identify X-rays which show symptoms of Pneumonia and those which do not. The model is built using TensorFlow and has an accuracy of 86%. \
 https://tombrooks248-x-ray-appapp-9pmb2z.streamlit.app/ \
 https://github.com/tombrooks248/x-ray
 
