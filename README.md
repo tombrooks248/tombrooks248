@@ -7,6 +7,7 @@ I'm a Lead Data Engineer at MHCLG (UK civil service), working on the planning da
 Most of my day-to-day work is open source:
 
 - **[pyspark-jobs](https://github.com/digital-land/pyspark-jobs)** – PySpark jobs on EMR, orchestrated with Airflow (MWAA). I led the migration of 55 pipelines onto it from ECS after our datasets outgrew single-machine processing.
+- **[airflow-dags](https://github.com/digital-land/airflow-dags)** – the Airflow DAGs that orchestrate our pipelines on MWAA, deployed to S3 with GitHub Actions and tested locally with Docker, LocalStack and the MWAA local runner.
 - **[digital-land-python](https://github.com/digital-land/digital-land-python)** – Python CLI and library for collecting source data and converting it into datasets.
 
 Before that I was at the Department for Business and Trade, working on Airflow pipelines and the Data Workspace platform (Django, Terraform).
