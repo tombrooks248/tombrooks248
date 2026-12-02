@@ -1,11 +1,20 @@
 # Hello, 👋
 
-I am _Tom Brooks_. I build things in Python
+I am _Tom Brooks_.
 
-### 😄 Pronouns
-He/Him
+I'm a Lead Data Engineer at MHCLG (UK civil service), working on the planning data platform. I build and run data pipelines in Python, PySpark and Airflow on AWS.
 
-### 🌱 My Projects
+Most of my day-to-day work is open source:
+
+- **[pyspark-jobs](https://github.com/digital-land/pyspark-jobs)** – PySpark jobs on EMR, orchestrated with Airflow (MWAA). I led the migration of 55 pipelines onto it from ECS after our datasets outgrew single-machine processing.
+- **[digital-land-python](https://github.com/digital-land/digital-land-python)** – Python CLI and library for collecting source data and converting it into datasets.
+
+Before that I was at the Department for Business and Trade, working on Airflow pipelines and the Data Workspace platform (Django, Terraform).
+
+**Tools I use most:** Python, PySpark, Airflow, Postgres, AWS (EMR, S3, IAM), Terraform, Docker, GitHub Actions, pytest
+
+## Earlier 🌱 ML projects
+
 #### :ambulance: EndoGPT
 EndoGPT is a medical NLP, we trained a version of ChatGPT(BioGPT) to generate synthetic endoscopy reports, which include long sections of free text, in partnership with Guy's and St Thomas’ Hospital. This anonomysises the data sufficient for the ethics board to approve releasing the reports to data scientists outside the hospital.\
 https://nabillawrence-endogpt-websiteappmain-5v2wnl.streamlit.app/ \
