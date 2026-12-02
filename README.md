@@ -27,9 +27,17 @@ https://tombrooks248-x-ray-appapp-9pmb2z.streamlit.app/ \
 https://github.com/tombrooks248/x-ray
 
 
-### My technologies
+## My technologies
 
-![](https://img.shields.io/badge/-Python-black?logo=python&style=plastic)  ![](https://img.shields.io/badge/-TensorFlow-black?logo=tensorflow&style=plastic)  ![](https://img.shields.io/badge/-GCP-black?logo=googlecloud&style=plastic)  ![](https://img.shields.io/badge/-NumPy-black?logo=numpy&style=plastic)  ![](https://img.shields.io/badge/-Pandas-black?logo=pandas&style=plastic)  ![](https://img.shields.io/badge/-Git-black?logo=git&style=plastic)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS%20(EMR%2C%20S3%2C%20IAM)-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 
 
 
